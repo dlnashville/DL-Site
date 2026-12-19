@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Langley | Nashville Country Musician</title>
+<meta name="description" content="David Langley is a professional country musician based in Nashville, TN. Listen to music, watch videos, and book a show.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#top" class="logo">David Langley</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#music">Music</a>
+    <a href="#videos">Videos</a>
+    <a href="#photos">Photos</a>
+    <a href="#links">Links</a>
+    <a href="#booking" class="nav-cta">Booking</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <p class="kicker">Nashville, Tennessee</p>
+    <h1>David Langley</h1>
+    <p class="tagline">Country music, played honest.</p>
+    <div class="hero-buttons">
+      <a class="btn" href="#music">Listen</a>
+      <a class="btn btn-outline" href="#booking">Book David</a>
+    </div>
+  </div>
+  <!-- EDIT: save your photo as images/hero-photo.jpg (portrait/vertical works best) -->
+  <div class="hero-photo"><img src="images/hero-photo.jpg" alt="David Langley" onload="this.parentNode.classList.add('has-photo')" onerror="this.style.display='none'"></div>
+</section>
+
+<section id="about" class="wrap">
+  <h2>About</h2>
+  <div class="about-grid">
+    <img src="images/david.jpg" alt="David Langley" class="portrait" onerror="this.style.display='none';this.parentNode.classList.add('no-photo')">
+    <div>
+      <!-- EDIT: replace this with your real bio -->
+      <p>
+David Langley
+Nashville, TN<br><br>
+<p>Teaching himself to play at the age of nine, David soon found his love and passion for the guitar. By 15, he was playing shows and nightclubs, quickly falling in love with performing. The passing of his mother when he was 17 was a profound loss he could never fully let go of. Feeling withdrawn and confused, he drifted in a difficult direction, turning more and more to his guitar and music for solace. Eventually, he discovered a passion for singing, entertaining, and serving as the frontman for his own shows.</p>
+Fast forward a couple of years, and he was opening shows for John Anderson, Mickey Gilley, Ricky Skaggs, Mel McDaniel, The Oak Ridge Boys, John Conlee, Johnny Lee, Tanya Tucker, Daryl Singletary, and many more—including one of his personal heroes, Merle Haggard, whom he opened for many times. At every performance, David proudly wears two handmade leather guitar straps crafted for him by his dear late friend Jerry Ward, who played bass and sang harmony with Merle during 17 of Haggard’s early, wildly successful years. David even opened a show for George Strait out on the West Coast at a beautiful venue called The Las Vegas Room.
+<p>In 1998, David met and performed on stage with Buck Owens, sparking a close friendship between the two. David soon became a regular performer at Buck Owens’ Crystal Palace in Bakersfield, California, and eventually became a part-time Buckaroo, filling in and being featured periodically with Buck and The Buckaroos. "The Buck didn't stop there," however. After a rehearsal one warm Central Valley day, Buck approached David and said, "Let’s record a duet." Once David caught his breath, he accepted Buck's offer with immense honor and pride. Only a handful of artists have ever had the opportunity to duet with Buck, and it was even rarer for Buck to extend the invitation himself.</p>
+David continued his career in California for a time. Following Buck’s passing, he moved back to Nashville in 2008, where he continues to live and perform today. Shortly after returning to Music City, he was hired directly by another one of his heroes, Mr. Ray Price, to play acoustic guitar in his band—and soon, he was hitting the road with Ray on a Willie Nelson tour that also featured Billy Bob Thornton.
+Today, David performs his own shows both on the road and in Nashville. He has four albums to his credit, holds endorsements with two guitar companies, and is currently working on a new album of country classics as well as an instrumental CD.
+
+</p>
+      <p>We invite you to browse his website and contact David for booking information <a href="index.html#booking">Here</a>
+
+</p>
+    </div>
+  </div>
+</section>
+
+<section id="music" class="wrap alt">
+  <h2>Music</h2>
+  <p class="note">Previews only. Full tracks are available to purchase.</p>
+  <div class="player" id="player">
+    <div class="now">
+      <div class="now-title" id="nowTitle">Select a track</div>
+<div class="now-buy"><a id="buyLink" href="https://davidlangley.hearnow.com" target="_blank" rel="noopener">Stream / Buy Track</a></div>
+    <audio id="audio" preload="none" controlsList="nodownload noplaybackrate" oncontextmenu="return false"></audio>
+    <div class="controls">
+      <button id="prev" aria-label="Previous">&#9198;</button>
+      <button id="play" aria-label="Play or pause">&#9654;</button>
+      <button id="next" aria-label="Next">&#9197;</button>
+      <span id="cur">0:00</span>
+      <input type="range" id="seek" min="0" max="100" value="0">
+      <span id="dur">0:00</span>
+    </div>
+    <ul class="tracklist" id="tracklist"></ul>
+  </div>
+</section>
+
+<section id="videos" class="wrap">
+  <h2>Videos</h2>
+  <div class="video-grid">
+    <div class="video"><iframe src="https://youtube.com/embed/XW5JQLzbWwU" title="Twangley Langley" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+  </div>
+  <p class="center"><a class="btn" href="https://youtube.com/@DavidLangley" target="_blank" rel="noopener">Watch more on YouTube</a></p>
+</section>
+
+<section id="photos" class="wrap alt">
+  <h2>Photos</h2>
+  <div class="gallery" id="gallery">
+    <img src="images/Against-The-Tree-Gibson.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/No-Hat-Hair.jpeg" alt="David Langley" loading="lazy">
+    <img src="images/dl-tele-snazzer-headstock.jpeg" alt="David Langley signature gtr headstock" loading="lazy">
+    <img src="images/black-hat-fence.jpg" alt="David Langley with guitar" loading="lazy">
+    <img src="images/against-the-wall-silver-tele.jpg" alt="David Langley in Nashville" loading="lazy">
+    <img src="images/Foot-On-Fence.jpg" alt="David Langley live" loading="lazy">
+    <img src="images/Simple-Man.png" alt="David Langley band" loading="lazy">
+    <img src="images/Luna-Daisy.jpg" alt="My Dog Luna" loading="lazy">
+    <img src="images/Me-With-The-Buckaroos.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/A-Younger-Me.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/Tootsies-With-Penn-And-Sticks.jpg" alt="David Langley band" loading="lazy">
+  </div>
+</section>
+
+  
+</section>
+<section id="photos" class="wrap alt">
+  <h2>Photos</h2>
+  <div class="gallery" id="gallery">
+    <!-- EDIT: put your photos in the images folder and list them here -->
+    <img src="images/Against-The-Tree-Gibson.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/No-Hat-Hair.jpeg" alt="David Langley" loading="lazy">
+    <img src="images/dl-tele-snazzer-headstock.jpeg" alt="David Langley signature gtr headstock" loading="lazy">
+    <img src="images/black-hat-fence.jpg" alt="David Langley with guitar" loading="lazy">
+    <img src="images/against-the-wall-silver-tele.jpg" alt="David Langley in Nashville" loading="lazy">
+    <img src="images/Foot-On-Fence.jpg" alt="David Langley live" loading="lazy">
+    <img src="images/Simple-Man.png" alt="David Langley band" loading="lazy">
+    <img src="images/Luna-Daisy.jpg" alt="My Dog Luna" loading="lazy">
+    <img src="images/Me-With-The-Buckaroos.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/A-Younger-Me.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/Tootsies-With-Penn-And-Sticks.jpg" alt="David Langley band" loading="lazy">
+  </div>
+</section>
+
+<section id="links" class="wrap">
+  <h2>Links</h2>
+  <p class="note">Find and follow David everywhere.</p>
+  <!-- To add another site (Spotify, TikTok, etc.), copy one of the link-btn lines below and change the name and address. -->
+  
+  <div class="links">
+    <a class="link-btn" href="https://www.youtube.com/@DavidLangley" target="_blank" rel="noopener">YouTube</a>
+    <a class="link-btn" href="https://www.facebook.com/dlnashville" target="_blank" rel="noopener">Facebook</a>
+    <a class="link-btn" href="https://www.instagram.com/langley615" target="_blank" rel="noopener">Instagram</a>
+    <a class="link-btn" href="https://www.patreon.com/davidlangley" target="_blank" rel="noopener">Patreon</a>
+    <a class="link-btn" href="https://soundcloud.com/dlnashville" target="_blank" rel="noopener">SoundCloud</a>
+    <a class="link-btn" href="https://www.tiktok.com/@dlnashville3" target="_blank" rel="noopener">TikTok</a>
+    <a class="link-btn" href="https://davidlangley.hearnow.com" target="_blank" rel="noopener">Stream or Buy Music</a>
+  </div>
+</section>
+<section id="booking" class="wrap alt">
+<h2>Booking &amp; Session Work</h2>
+  <p class="center">Weddings, Venues, Festivals, Private Events and Session Work. Tell me about your event and I'll get back to you soon.</p>
+  <form class="form" action="https://api.web3forms.com/submit" method="POST">
+    <!-- EDIT: get a free access key at web3forms.com using your email, paste it below -->
+    <input type="hidden" name="access_key" value="2fc86aac-b205-4e2c-9071-e13a313aab94">
+    <input type="hidden" name="subject" value="New booking inquiry from dlnashville.com">
+    <input type="checkbox" name="botcheck" class="hidden" style="display:none">
+    <label>Your name<input type="text" name="name" required></label>
+    <label>Email<input type="email" name="email" required></label>
+    <label>Phone (optional)<input type="tel" name="phone"></label>
+    <label>Event date<input type="date" name="event_date"></label>
+    <label>Venue / city<input type="text" name="venue"></label>
+    <label>Type of event
+      <select name="event_type">
+      <footer class="footer">
+  <p>&copy; 2026 David Langley. All rights reserved.</p>
+</footer>
+
+<script>
+  const tracks = [
+    { title: "Where The Pieces Fall (A Song For Merle Haggard)", src: "audio/Pieces-Fall.mp3", buy: "https://davidlangley.hearnow.com" },
+    { title: "It's A Texas Thing (All Guitar Work By David)", src: "audio/Texas-Thing.mp3", buy: "https://davidlangley.hearnow.com" },
+    { title: "Twangley Breakdown (Instrumental to showcase David's Guitar Skills)", src: "audio/Twangley-2.mp3", buy: "https://davidlangley.hearnow.com" }
+  ];
+  const audio = document.getElementById("audio"), titleEl = document.getElementById("nowTitle"), buyEl = document.getElementById("buyLink"), playBtn = document.getElementById("play"), listEl = document.getElementById("tracklist"), seek = document.getElementById("seek"), curEl = document.getElementById("cur"), durEl = document.getElementById("dur");
+  let idx = 0;
+  const fmt = s => isFinite(s) ? `${Math.floor(s/60)}:${Math.floor(s%60).toString().padStart(2,"0")}` : "0:00";
+  function load(i, play) {
+    idx = (i + tracks.length) % tracks.length;
+    audio.src = tracks[idx].src; titleEl.textContent = tracks[idx].title; buyEl.href = tracks[idx].buy;
+    document.querySelectorAll("#tracklist li").forEach((li, n) => li.classList.toggle("active", n === idx));
+    if (play) { audio.play(); playBtn.textContent = "⏸"; }
+  }
+  tracks.forEach((t, i) => { const li = document.createElement("li"); li.textContent = t.title; li.onclick = () => load(i, true); listEl.appendChild(li); });
+  playBtn.onclick = () => audio.paused ? (audio.play(), playBtn.textContent = "⏸") : (audio.pause(), playBtn.textContent = "▶");
+  document.getElementById("prev").onclick = () => load(idx - 1, true);
+  document.getElementById("next").onclick = () => load(idx + 1, true);
+  audio.ontimeupdate = () => { curEl.textContent = fmt(audio.currentTime); if (audio.duration) seek.value = (audio.currentTime / audio.duration) * 100; };
+  audio.onloadedmetadata = () => durEl.textContent = fmt(audio.duration);
+  audio.onended = () => load(idx + 1, true);
+  seek.oninput = () => { if (audio.duration) audio.currentTime = (seek.value / 100) * audio.duration; };
+  load(0, false);
+</script>
+</body>
+</html>
+
+        <option>Venue / club show</option>
+        <option>Wedding</option>
+        <option>Private party</option>
+        <option>Festival</option>
+        <option>Session Work</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label>Details<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Send inquiry</button>
+  </form>
+  
+  <p class="center small">Prefer email? Reach me at <a href="mailto:guitarlangley@gmail.com">guitarlangley@gmail.com</a></p>
+</section>
