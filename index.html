@@ -8,6 +8,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+  <style>
+  .gallery img { cursor: zoom-in; transition: transform 0.2s ease; }
+  .gallery img:hover { transform: scale(1.02); }
+  #lightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(0, 0, 0, 0.9); align-items: center; justify-content: center;
+    padding: 24px; cursor: zoom-out;
+  }
+  #lightbox.open { display: flex; }
+  #lightbox img { max-width: 92vw; max-height: 90vh; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); }
+  #lightbox-close {
+    position: absolute; top: 18px; right: 26px; color: #fff;
+    font-size: 36px; font-weight: bold; cursor: pointer; line-height: 1;
+  }
+</style>
+
 </head>
 <body>
 
@@ -176,5 +192,26 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
   seek.oninput = () => { if (audio.duration) audio.currentTime = (seek.value / 100) * audio.duration; };
   load(0, false);
 </script>
+  <div id="lightbox" aria-hidden="true">
+  <span id="lightbox-close" aria-label="Close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script>
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  document.querySelectorAll("#gallery img").forEach(img => {
+    img.addEventListener("click", () => {
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add("open");
+    });
+  });
+  lightbox.addEventListener("click", () => lightbox.classList.remove("open"));
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") lightbox.classList.remove("open");
+  });
+</script>
+
 </body>
 </html>
