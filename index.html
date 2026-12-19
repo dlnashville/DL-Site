@@ -105,31 +105,9 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
   </div>
 </section>
 
-  
-</section>
-<section id="photos" class="wrap alt">
-  <h2>Photos</h2>
-  <div class="gallery" id="gallery">
-    <!-- EDIT: put your photos in the images folder and list them here -->
-    <img src="images/Against-The-Tree-Gibson.jpg" alt="David Langley band" loading="lazy">
-    <img src="images/No-Hat-Hair.jpeg" alt="David Langley" loading="lazy">
-    <img src="images/dl-tele-snazzer-headstock.jpeg" alt="David Langley signature gtr headstock" loading="lazy">
-    <img src="images/black-hat-fence.jpg" alt="David Langley with guitar" loading="lazy">
-    <img src="images/against-the-wall-silver-tele.jpg" alt="David Langley in Nashville" loading="lazy">
-    <img src="images/Foot-On-Fence.jpg" alt="David Langley live" loading="lazy">
-    <img src="images/Simple-Man.png" alt="David Langley band" loading="lazy">
-    <img src="images/Luna-Daisy.jpg" alt="My Dog Luna" loading="lazy">
-    <img src="images/Me-With-The-Buckaroos.jpg" alt="David Langley band" loading="lazy">
-    <img src="images/A-Younger-Me.jpg" alt="David Langley band" loading="lazy">
-    <img src="images/Tootsies-With-Penn-And-Sticks.jpg" alt="David Langley band" loading="lazy">
-  </div>
-</section>
-
 <section id="links" class="wrap">
   <h2>Links</h2>
   <p class="note">Find and follow David everywhere.</p>
-  <!-- To add another site (Spotify, TikTok, etc.), copy one of the link-btn lines below and change the name and address. -->
-  
   <div class="links">
     <a class="link-btn" href="https://www.youtube.com/@DavidLangley" target="_blank" rel="noopener">YouTube</a>
     <a class="link-btn" href="https://www.facebook.com/dlnashville" target="_blank" rel="noopener">Facebook</a>
@@ -140,11 +118,11 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
     <a class="link-btn" href="https://davidlangley.hearnow.com" target="_blank" rel="noopener">Stream or Buy Music</a>
   </div>
 </section>
+
 <section id="booking" class="wrap alt">
-<h2>Booking &amp; Session Work</h2>
+  <h2>Booking &amp; Session Work</h2>
   <p class="center">Weddings, Venues, Festivals, Private Events and Session Work. Tell me about your event and I'll get back to you soon.</p>
   <form class="form" action="https://api.web3forms.com/submit" method="POST">
-    <!-- EDIT: get a free access key at web3forms.com using your email, paste it below -->
     <input type="hidden" name="access_key" value="2fc86aac-b205-4e2c-9071-e13a313aab94">
     <input type="hidden" name="subject" value="New booking inquiry from dlnashville.com">
     <input type="checkbox" name="botcheck" class="hidden" style="display:none">
@@ -155,7 +133,21 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
     <label>Venue / city<input type="text" name="venue"></label>
     <label>Type of event
       <select name="event_type">
-      <footer class="footer">
+        <option>Venue / club show</option>
+        <option>Wedding</option>
+        <option>Private party</option>
+        <option>Festival</option>
+        <option>Session Work</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label>Details<textarea name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Send inquiry</button>
+  </form>
+  <p class="center small">Prefer email? Reach me at <a href="mailto:guitarlangley@gmail.com">guitarlangley@gmail.com</a></p>
+</section>
+
+<footer class="footer">
   <p>&copy; 2026 David Langley. All rights reserved.</p>
 </footer>
 
@@ -186,18 +178,3 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
 </script>
 </body>
 </html>
-
-        <option>Venue / club show</option>
-        <option>Wedding</option>
-        <option>Private party</option>
-        <option>Festival</option>
-        <option>Session Work</option>
-        <option>Other</option>
-      </select>
-    </label>
-    <label>Details<textarea name="message" rows="5" required></textarea></label>
-    <button class="btn" type="submit">Send inquiry</button>
-  </form>
-  
-  <p class="center small">Prefer email? Reach me at <a href="mailto:guitarlangley@gmail.com">guitarlangley@gmail.com</a></p>
-</section>
