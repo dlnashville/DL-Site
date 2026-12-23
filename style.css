@@ -141,14 +141,23 @@ h2::after{content:"";display:block;width:48px;height:2px;background:var(--brass)
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
 /* ---------- Gallery ---------- */
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));grid-auto-rows:200px;grid-auto-flow:dense;gap:12px}
-.gallery img{width:100%;height:100%;object-fit:cover;border-radius:4px;cursor:zoom-in;transition:opacity .25s;background:var(--card)}
-.gallery img:hover{opacity:.85}
-@media(min-width:760px){.gallery img:nth-child(1){grid-column:span 2;grid-row:span 2}}
-.lightbox{
-  position:fixed;inset:0;z-index:100;background:rgba(10,6,3,.95);
-  display:none;align-items:center;justify-content:center;padding:4vw;cursor:zoom-out;
-}
+<section id="photos" class="wrap alt">
+  <h2>Photos</h2>
+  <div class="gallery" id="gallery">
+    <img src="images/Against-The-Tree-Gibson.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/No-Hat-Hair.jpeg" alt="David Langley" loading="lazy">
+    <img src="images/dl-tele-snazzer-headstock.jpeg" alt="David Langley signature gtr headstock" loading="lazy">
+    <img src="images/black-hat-fence.jpg" alt="David Langley with guitar" loading="lazy">
+    <img src="images/against-the-wall-silver-tele.jpg" alt="David Langley in Nashville" loading="lazy">
+    <img src="images/Foot-On-Fence.jpg" alt="David Langley live" loading="lazy">
+    <img src="images/Simple-Man.png" alt="David Langley band" loading="lazy">
+    <img src="images/Luna-Daisy.jpg" alt="My Dog Luna" loading="lazy">
+    <img src="images/Me-With-The-Buckaroos.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/A-Younger-Me.jpg" alt="David Langley band" loading="lazy">
+    <img src="images/Tootsies-With-Penn-And-Sticks.jpg" alt="David Langley band" loading="lazy">
+  </div>
+</section>
+
 .lightbox.open{display:flex}
 .lightbox img{max-height:92vh;max-width:92vw;object-fit:contain}
 
