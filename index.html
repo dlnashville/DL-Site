@@ -105,16 +105,28 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
   <p class="center"><a class="btn" href="https://youtube.com/@DavidLangley" target="_blank" rel="noopener">Watch more on YouTube</a></p>
 </section>
 
-
 <style>
-  #gallery img {
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .gallery img {
     width: 100%;
-    height: 240px;
-    object-fit: contain;
-    background: #111;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 8px;
+    display: block;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+
+  .gallery img:hover {
+    transform: scale(1.02);
   }
 </style>
-
 <section id="photos" class="wrap alt">
   <h2>Photos</h2>
   <div class="gallery" id="gallery">
@@ -131,6 +143,7 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
     <img src="images/Tootsies-With-Penn-And-Sticks.jpg" alt="David Langley band" loading="lazy">
   </div>
 </section>
+
 
 </section>
 
