@@ -109,7 +109,11 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
   .gallery {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 16px;
+    gap: 20px;
+  }
+
+  .gallery figure {
+    margin: 0;
   }
 
   .gallery img {
@@ -126,9 +130,41 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
   .gallery img:hover {
     transform: scale(1.02);
   }
+
+  .gallery figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    line-height: 1.35;
+    text-align: center;
+    opacity: 0.85;
+  }
 </style>
 <section id="photos" class="wrap alt">
-      <figure>
+  <h2>Photos</h2>
+  <div class="gallery" id="gallery">
+    <figure>
+      <img src="images/Against-The-Tree-Gibson.jpg" alt="David Langley band" loading="lazy">
+    </figure>
+    <figure>
+      <img src="images/No-Hat-Hair.jpeg" alt="David Langley" loading="lazy">
+    </figure>
+    <figure>
+      <img src="images/dl-tele-snazzer-headstock.jpeg" alt="David Langley signature gtr headstock" loading="lazy">
+      <figcaption>My Signature Telecaster</figcaption>
+    </figure>
+    <figure>
+      <img src="images/black-hat-fence.jpg" alt="David Langley with guitar" loading="lazy">
+    </figure>
+    <figure>
+      <img src="images/against-the-wall-silver-tele.jpg" alt="David Langley in Nashville" loading="lazy">
+    </figure>
+    <figure>
+      <img src="images/Foot-On-Fence.jpg" alt="David Langley live" loading="lazy">
+    </figure>
+    <figure>
+      <img src="images/Simple-Man.png" alt="David Langley band" loading="lazy">
+    </figure>
+    <figure>
       <img src="images/Luna-Daisy.jpg" alt="My Dog Luna" loading="lazy">
       <figcaption>My Dog Luna</figcaption>
     </figure>
@@ -144,6 +180,9 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
       <img src="images/Tootsies-With-Penn-And-Sticks.jpg" alt="David Langley band" loading="lazy">
       <figcaption>Playing Tootsie's in Nashville</figcaption>
     </figure>
+  </div>
+</section>
+
 
 </section>
 
