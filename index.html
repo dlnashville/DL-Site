@@ -108,39 +108,32 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
 <style>
   .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 20px;
   }
-
   .gallery figure {
     margin: 0;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
   }
-
   .gallery img {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 220px;
     object-fit: cover;
-    object-position: top center;
-    border-radius: 8px;
     display: block;
     cursor: pointer;
-    transition: transform 0.2s ease;
   }
-
-  .gallery img:hover {
-    transform: scale(1.02);
-  }
-
   .gallery figcaption {
-    margin-top: 8px;
+    padding: 8px 10px;
     font-size: 0.9rem;
-    line-height: 1.35;
     text-align: center;
-    opacity: 0.85;
   }
 </style>
-<section id="photos" class="wrap alt">
-  </style>
+
 <section id="photos" class="wrap alt">
   <h2>Photos</h2>
   <div class="gallery" id="gallery">
@@ -195,9 +188,6 @@ Today, David performs his own shows both on the road and in Nashville. He has fo
     <figure>
       <img src="images/Logo.jpg" alt="David Langley logo" loading="lazy">
     </figure>
-  </div>
-</section>
-
   </div>
 </section>
 
